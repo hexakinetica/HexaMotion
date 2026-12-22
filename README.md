@@ -43,14 +43,14 @@ HexaMotion turns the points you teach into robot motion. It plans every move, ke
 - Runs counters, conditions, waits and subprograms.
 - Works in tool and base frames.
 
+## Source code
+
+The source code of HexaMotion used to be public. For security reasons it is now available only on request: write to [contact@hexakinetica.com](mailto:contact@hexakinetica.com).
+
 <br>
 
 <p align="center">
   <a href="https://www.hexakinetica.com">hexakinetica.com</a> &nbsp;·&nbsp;
   <a href="https://www.youtube.com/@hexakinetica">YouTube</a> &nbsp;·&nbsp;
   <a href="mailto:contact@hexakinetica.com">contact@hexakinetica.com</a>
-</p>
-
-<p align="center">
-  <sub>Looking for the source? The early beta that used to be here is closed. The current HexaMotion is part of HexaStudio.</sub>
 </p>
